@@ -1,0 +1,494 @@
+
+main img {
+    margin: 0.8em;
+    height: 600px;
+    padding: 0.2em;
+}
+:root {
+    --primary-color: white;
+    --secondary-color: rgb(34, 28, 39);
+    --background-color: #3c3042;    
+    --accent-color: rgb(153, 39, 241);
+    --pad: max(20px, 4vmin);
+    font-size: 16px;
+    font-family:
+        "Helvetica Neue",
+        Roboto,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    sans-serif;
+}
+a {
+    color: var(--accent-color);
+}
+h1 {
+  font-size: 2em;
+  text-shadow: 0.1em 0.05em 0px  var(--accent-color);
+}
+h2 {
+  font-size: 1.3em;
+  text-align: center;
+    border-radius: 15px;
+    background-color: var(--secondary-color);
+}
+h3 {
+  font-size: 1.1em;
+  padding-left: 15px;
+  margin: 0.5em;
+  border-radius: 15px;
+  background-color: var(--secondary-color);
+}
+p {
+    color: var(--secondary-color);
+    font-size: 1em;
+    color: #ffffff;
+}
+.graella{
+    display: grid;
+    grid-template-areas:
+  "b a a"
+  "b a a"
+  "b a a";
+    grid-template-columns: 1fr 2fr;
+    
+}
+main{
+    grid-area: a;
+    background-color: var(--background-color);
+
+}
+body{
+        background-color: var(--background-color);
+}
+
+.content{
+    height: 100%;
+    margin: 0.5em;
+    padding: 2em;
+    background-color: var(--background-color);
+    transition: 0.5s;
+}
+
+#header {
+    grid-area: titulo;
+  position: fixed;
+  display: block;
+  left: calc(var(--pad)*2);
+  top: calc(var(--pad)*2);
+}
+
+.fotos > img {
+    border: 1px solid var(--accent-color);
+    transition: 0.5s;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.llavero {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.llavero img {
+      width: 100%;
+    height: 100%;
+    object-fit: contain;
+    box-shadow: 0 0 0 0;
+}
+.ll {
+    width: 15em;
+}
+.fotos img:hover {
+    height: 330px;
+    transition: 0.5s;
+}
+.proyect img{
+        border: 1px solid var(--accent-color);
+    transition: 0.5s;
+}
+.proyect img:hover {
+    height: 330px;
+        transition: 0.5s;
+}
+  
+/* Animaciones */
+
+.chifura {
+
+   position: relative;
+   top: 0;
+   left: 0;
+}
+#chifura1 {
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-name: rotar;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+#chifura2 {
+    visibility: hidden;
+    position: relative;
+    top: 0;
+    left: 0;
+    animation-name: reemplazo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+.momo {
+   position: relative;
+   top: 0;
+   left: 0;
+}
+#momo1 {
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-name: rotar;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+#momo2 {
+    visibility: hidden;
+    position: relative;
+    top: 0;
+    left: 0;
+    animation-name: reemplazo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+.reimu {
+   position: relative;
+   top: 0;
+   left: 0;
+}
+#reimu1 {
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-name: rotar;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+#reimu2 {
+    visibility: hidden;
+    position: relative;
+    top: 0;
+    left: 0;
+    animation-name: reemplazo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+.remilia {
+   position: relative;
+   top: 0;
+   left: 0;
+}
+#remilia1 {
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-name: rotar;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+#remilia2 {
+    visibility: hidden;
+    position: relative;
+    top: 0;
+    left: 0;
+    animation-name: reemplazo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+.rime {
+   position: relative;
+   top: 0;
+   left: 0;
+}
+#rime1 {
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-name: rotar;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+#rime2 {
+    visibility: hidden;
+    position: relative;
+    top: 0;
+    left: 0;
+    animation-name: reemplazo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+.kafu {
+   position: relative;
+   top: 0;
+   left: 0;
+}
+#kafu1 {
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-name: rotar;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+#kafu2 {
+    visibility: hidden;
+    position: relative;
+    top: 0;
+    left: 0;
+    animation-name: reemplazo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0;
+}
+@keyframes rotar {
+    
+    0% {
+        transform: rotateY(0deg);
+        visibility: visible;
+    }
+    24%{
+        transform: rotateY(86.4deg);
+        visibility: visible;
+    }
+    25%{
+        transform: rotateY(90deg);
+        visibility: hidden;
+    }
+    49%{
+        transform: rotateY(176.4deg);
+        visibility: hidden;
+    }
+    50%{
+        transform: rotateY(180deg);
+        visibility: hidden;
+    }
+    74%{
+        transform: rotateY(266.4deg);
+        visibility: hidden;
+    }
+    75%{
+        transform: rotateY(270deg);
+        visibility: visible;
+    }
+    
+    99%{
+        transform: rotateY(356.4deg);
+        visibility: visible;
+    }
+    100%{
+        visibility: visible;
+        transform: rotateY(360deg);
+    }
+}
+@keyframes reemplazo {
+    
+    0% {
+        transform: rotateY(0deg);
+        visibility: hidden;
+    }
+    24%{
+        transform: rotateY(86.4deg);
+        visibility: hidden;
+    }
+    25%{
+        transform: rotateY(90deg);
+        visibility: visible;
+    }
+    49%{
+        transform: rotateY(176.4deg);
+        visibility: visible;
+    }
+    50%{
+        transform: rotateY(180deg);
+        visibility: visible;
+    }
+    74%{
+        transform: rotateY(266.4deg);
+        visibility: visible;
+    }
+    75%{
+        transform: rotateY(270deg);
+        visibility: hidden;
+    }
+    
+    99%{
+        transform: rotateY(356.4deg);
+        visibility: hidden;
+    }
+    100%{
+        visibility: hidden;
+        transform: rotateY(360deg);
+    }
+}
+
+/* Coses ns */
+#page {
+border: 2em solid var(--secondary-color);
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+    background-color: var(--background-color);
+  color: #fff;
+  transition-property: background-color;
+  transition-duration: .9s;
+  transition-timing-function: cubic-bezier(0.1, 0.4, 0.2, 1);
+}
+#inpage{
+        border: 2em solid var(--secondary-color);
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--c-bg);
+  color: #fff;
+  transition-property: background-color;
+  transition-duration: .9s;
+  transition-timing-function: cubic-bezier(0.1, 0.4, 0.2, 1);
+}
+
+#frame {
+  position: fixed;
+  left: var(--pad);
+  right: var(--pad);
+  top: var(--pad);
+  bottom: var(--pad);
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+
+/*.frame-line {
+  position: absolute;
+  background-color: #fff;
+  opacity: .5;
+}
+#frame-line-left {
+  left: 0;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  z-index: 10;
+}
+#frame-line-right {
+  right: 0;
+  top: 0;
+  width: 2px;
+  height: 100%;
+    z-index: 10;
+}
+#frame-line-top {
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 2px;
+    z-index: 10;
+}
+#frame-line-bottom {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+    z-index: 10;
+}*/
+/*Programas*/
+.programacion {
+    display: flex;
+    flex-direction: column;
+    
+}
+.programacion img, .programacion a{
+    align-self: center;
+}
+.item {
+  box-sizing: border-box;
+  display: flex;
+  color: var(--primary-color);
+  text-decoration: none;
+  flex-direction: column;
+}
+.item p:hover {
+  color: var(--accent-color);
+  transition: 0.3s;
+}
+footer {
+    padding-top: 0.3em;
+    padding-left: 2em;
+    padding-bottom: 0.2em;
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    position: fixed;
+    bottom: 0;
+    background-color: var(--secondary-color);
+}
+#top-square{
+    padding-top: 0.3em;
+    padding-left: 2em;
+    padding-bottom: 1.65em;
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    position: fixed;
+    top: 0;
+    background-color: var(--secondary-color);
+}
+/*Desktop*/
+
+@media screen and (min-width: 1000px){
+.llavero {
+    display: flex;
+    align-items: center;
+}
+main img {
+    margin: 0.8em;
+    height: 300px;
+    padding: 0.2em;
+}
+}

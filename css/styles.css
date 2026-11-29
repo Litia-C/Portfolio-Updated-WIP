@@ -1,0 +1,105 @@
+
+/* Detalles generales */
+* {
+
+
+}
+
+
+
+
+.negrita {
+  font-weight: bold;
+}
+body {
+
+}
+
+main {
+  padding: 1.4em;
+}
+footer {
+  max-height: fit-content;
+
+  position: relative;
+  text-align: center;
+  background-color: palevioletred;
+  background-size: cover;
+}
+
+/* Menu */
+
+.hamb-menu {
+  width: 100%;
+  max-height: 4em;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  background-color: pink;
+}
+.icono {
+  padding: 0 1em;
+  width: fit-content;
+  font-weight: 600;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+#hamb-menu {
+  display: none;
+}
+
+/*Desktop*/
+
+@media screen and (min-width: 1000px)  {
+  /*General*/
+  * {
+    font-size: 1.01em;
+}
+  h1 {
+    font-size: 3em;
+  }
+  h2 {
+    font-size: 2em;
+  }
+  h3 {
+    font-size: 1.5em;
+  }
+
+  .boton-subir > img {
+  height: 4em;
+}
+  /* Menu*/
+  .items {
+    visibility: visible;
+    min-width: 30%;
+  flex-direction: column; 
+  
+  transition: 0.5s;
+  }
+  .icono {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+  .item{
+    visibility: visible;
+    width: fit-content;
+    padding: 0 2em;
+    border-radius: 20px;
+    flex-direction: row;
+    text-align: center;
+  }
+
+  .icono label {
+    display: none;
+  }
+  .hamb-menu label::before {
+    display: none;
+  }
+  
+
+}
