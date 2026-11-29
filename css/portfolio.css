@@ -68,6 +68,7 @@ body{
 }
 
 #bienvenida {
+    align-self: center;
     padding-top: 2em;
     font-size: 5em;
     text-align: center;
@@ -83,11 +84,16 @@ body{
 }
 
 #header {
-    grid-area: titulo;
   position: fixed;
-  display: block;
+  max-width: 20em;
+  height: 100%;
   left: calc(var(--pad)*2);
   top: calc(var(--pad)*2);
+}
+
+.bloque-navegador{
+
+    padding-top: 5em;
 }
 
 .fotos > img {
@@ -129,8 +135,21 @@ body{
         transition: 0.5s;
 }
   
+header img {
+    width: 70px;
+    padding: 10px;
+    border-radius: 50px;
+}
 /* Animaciones */
 
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in; /* remove infinite*/
+}
 .chifura {
 
    position: relative;
