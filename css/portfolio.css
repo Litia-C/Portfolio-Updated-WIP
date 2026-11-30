@@ -101,6 +101,13 @@ body{
     transition: 0.5s;
 }
 
+img:active {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(2); 
+    z-index: 1000;
+}
 .fotos {
     display: flex;
     justify-content: center;
